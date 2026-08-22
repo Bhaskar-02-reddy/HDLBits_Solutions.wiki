@@ -3,7 +3,7 @@ Welcome to the HDLBits_Solutions wiki!
      > Getting Started
      > Output Zero
 2. Verilog Language
-     >  Basics
+>  Basics
         > Simple wire
         > Four wires
         > Inverter
